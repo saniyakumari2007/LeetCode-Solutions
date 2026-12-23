@@ -33,6 +33,7 @@ My Java solutions to LeetCode problems, documenting my Data Structures and Algor
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0009-palindrome-number](https://github.com/saniyakumari2007/LeetCode-Solutions/tree/main/0009-palindrome-number/) | Easy |
 | [0268-missing-number](https://github.com/saniyakumari2007/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
